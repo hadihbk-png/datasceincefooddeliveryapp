@@ -1,0 +1,14 @@
+# Netlify serves only the static form in web/. The Python model runs on Render (render.yaml).
+# base = "web" also stops Netlify from trying to pip-install the root requirements.txt.
+[build]
+  base = "web"
+  publish = "."
+  command = ""
+
+# Forward /api/* to the Render service. REPLACE the URL below with your Render service URL
+# (shown on the Render dashboard after the first deploy).
+[[redirects]]
+  from = "/api/*"
+  to = "https://dubai-delivery-api.onrender.com/:splat"
+  status = 200
+  force = true

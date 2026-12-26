@@ -1,0 +1,1023 @@
+{
+ "cleaning": {
+  "rows_in": 10000,
+  "exact_duplicates_removed": 130,
+  "repeated_order_ids_after_dedup": 0,
+  "target_missing_removed": 0,
+  "target_nonpositive_removed": 25,
+  "target_implausible_seconds_removed": 35,
+  "rows_out": 9810,
+  "distance_metres_converted": 54,
+  "items_zero_set_missing": 30,
+  "missing_after_cleaning": {
+   "area": 0,
+   "food_type": 0,
+   "time_of_day": 0,
+   "traffic_level": 278,
+   "weather": 295,
+   "vehicle_type": 0,
+   "distance_km": 231,
+   "items_in_order": 239
+  },
+  "labels_after_cleaning": {
+   "area": [
+    "Al Barsha",
+    "Business Bay",
+    "Deira",
+    "Downtown Dubai",
+    "Dubai Marina",
+    "Dubai Silicon Oasis",
+    "Jumeirah",
+    "Jumeirah Village Circle"
+   ],
+   "food_type": [
+    "Burgers",
+    "Desserts",
+    "Fried chicken",
+    "Grills",
+    "Pizza",
+    "Salads",
+    "Sandwiches",
+    "Seafood"
+   ],
+   "time_of_day": [
+    "Afternoon",
+    "Evening",
+    "Late night",
+    "Lunch",
+    "Morning"
+   ],
+   "traffic_level": [
+    "High",
+    "Low",
+    "Medium"
+   ],
+   "weather": [
+    "Clear",
+    "Extreme heat",
+    "Fog",
+    "Rain",
+    "Sandstorm"
+   ],
+   "vehicle_type": [
+    "Bicycle",
+    "Car",
+    "Motorbike"
+   ]
+  }
+ },
+ "train_driver_overview": {
+  "area": [
+   [
+    "Al Barsha",
+    "37.09",
+    "961"
+   ],
+   [
+    "Business Bay",
+    "38.61",
+    "1083"
+   ],
+   [
+    "Deira",
+    "36.6",
+    "924"
+   ],
+   [
+    "Downtown Dubai",
+    "38.87",
+    "1129"
+   ],
+   [
+    "Dubai Marina",
+    "38.1",
+    "1328"
+   ],
+   [
+    "Dubai Silicon Oasis",
+    "40.92",
+    "534"
+   ],
+   [
+    "Jumeirah",
+    "36.68",
+    "556"
+   ],
+   [
+    "Jumeirah Village Circle",
+    "40.62",
+    "1333"
+   ]
+  ],
+  "food_type": [
+   [
+    "Burgers",
+    "35.91",
+    "1599"
+   ],
+   [
+    "Desserts",
+    "32.5",
+    "550"
+   ],
+   [
+    "Fried chicken",
+    "36.96",
+    "1101"
+   ],
+   [
+    "Grills",
+    "45.43",
+    "1071"
+   ],
+   [
+    "Pizza",
+    "42.03",
+    "1311"
+   ],
+   [
+    "Salads",
+    "33.62",
+    "684"
+   ],
+   [
+    "Sandwiches",
+    "33.42",
+    "918"
+   ],
+   [
+    "Seafood",
+    "46.78",
+    "614"
+   ]
+  ],
+  "time_of_day": [
+   [
+    "Afternoon",
+    "36.14",
+    "1079"
+   ],
+   [
+    "Evening",
+    "41.01",
+    "2909"
+   ],
+   [
+    "Late night",
+    "34.2",
+    "1258"
+   ],
+   [
+    "Lunch",
+    "39.75",
+    "1983"
+   ],
+   [
+    "Morning",
+    "35.57",
+    "619"
+   ]
+  ],
+  "traffic_level": [
+   [
+    "High",
+    "41.49",
+    "2632"
+   ],
+   [
+    "Low",
+    "35.28",
+    "2148"
+   ],
+   [
+    "Medium",
+    "38.18",
+    "2857"
+   ],
+   [
+    NaN,
+    "38.3",
+    "211"
+   ]
+  ],
+  "weather": [
+   [
+    "Clear",
+    "38.03",
+    "5803"
+   ],
+   [
+    "Extreme heat",
+    "38.81",
+    "1271"
+   ],
+   [
+    "Fog",
+    "38.02",
+    "40"
+   ],
+   [
+    "Rain",
+    "44.69",
+    "204"
+   ],
+   [
+    "Sandstorm",
+    "40.96",
+    "285"
+   ],
+   [
+    NaN,
+    "40.21",
+    "245"
+   ]
+  ],
+  "vehicle_type": [
+   [
+    "Bicycle",
+    "36.51",
+    "570"
+   ],
+   [
+    "Car",
+    "45.36",
+    "1361"
+   ],
+   [
+    "Motorbike",
+    "37.12",
+    "5917"
+   ]
+  ],
+  "corr_distance": 0.5832815174194568,
+  "corr_items": 0.19353217189989322
+ },
+ "baselines": {
+  "mean": {
+   "rmse": 11.774844802054648,
+   "rmse_std": 0.333913455241601,
+   "mae": 9.04503256844031,
+   "r2": -0.001454883797346603
+  },
+  "linear": {
+   "rmse": 6.85795912802223,
+   "rmse_std": 0.16693214956466707,
+   "mae": 4.841657270564437,
+   "r2": 0.6597642001023007
+  }
+ },
+ "imputation": {
+  "linear_family|unknown|flags=False": 6.8797,
+  "linear_family|unknown|flags=True": 6.858,
+  "linear_family|mode|flags=False": 6.8683,
+  "linear_family|mode|flags=True": 6.858,
+  "linear_family|mode_by_tod|flags=False": 6.8658,
+  "linear_family|mode_by_tod|flags=True": 6.854,
+  "tree_family|unknown|flags=False": 6.787,
+  "tree_family|unknown|flags=True": 6.7806,
+  "tree_family|mode|flags=False": 6.8081,
+  "tree_family|mode|flags=True": 6.7884,
+  "tree_family|mode_by_tod|flags=False": 6.8038,
+  "tree_family|mode_by_tod|flags=True": 6.7868
+ },
+ "feature_selection": {
+  "linear_family": {
+   "chosen": [
+    "dist_x_traffic",
+    "dist_x_vehicle"
+   ],
+   "final_rmse": 6.7267,
+   "trace": [
+    {
+     "step": 1,
+     "feature": "dist_x_traffic",
+     "rmse": 6.7463,
+     "gain_vs_current": 0.1077
+    },
+    {
+     "step": 1,
+     "feature": "dist_x_vehicle",
+     "rmse": 6.8354,
+     "gain_vs_current": 0.0186
+    },
+    {
+     "step": 1,
+     "feature": "dist_sq",
+     "rmse": 6.8551,
+     "gain_vs_current": -0.0011
+    },
+    {
+     "step": 1,
+     "feature": "log_dist",
+     "rmse": 6.8531,
+     "gain_vs_current": 0.001
+    },
+    {
+     "step": 1,
+     "feature": "items_x_food",
+     "rmse": 6.8562,
+     "gain_vs_current": -0.0022
+    },
+    {
+     "step": 1,
+     "feature": "peak_flag",
+     "rmse": 6.854,
+     "gain_vs_current": -0.0
+    },
+    {
+     "step": 1,
+     "feature": "bad_weather_flag",
+     "rmse": 6.854,
+     "gain_vs_current": -0.0
+    },
+    {
+     "step": 1,
+     "feature": "area_x_tod",
+     "rmse": 6.8722,
+     "gain_vs_current": -0.0182
+    },
+    {
+     "step": 2,
+     "feature": "dist_x_vehicle",
+     "rmse": 6.7267,
+     "gain_vs_current": 0.0197
+    },
+    {
+     "step": 2,
+     "feature": "dist_sq",
+     "rmse": 6.7488,
+     "gain_vs_current": -0.0024
+    },
+    {
+     "step": 2,
+     "feature": "log_dist",
+     "rmse": 6.7476,
+     "gain_vs_current": -0.0013
+    },
+    {
+     "step": 2,
+     "feature": "items_x_food",
+     "rmse": 6.7471,
+     "gain_vs_current": -0.0007
+    },
+    {
+     "step": 2,
+     "feature": "peak_flag",
+     "rmse": 6.7463,
+     "gain_vs_current": -0.0
+    },
+    {
+     "step": 2,
+     "feature": "bad_weather_flag",
+     "rmse": 6.7463,
+     "gain_vs_current": -0.0
+    },
+    {
+     "step": 2,
+     "feature": "area_x_tod",
+     "rmse": 6.7614,
+     "gain_vs_current": -0.015
+    },
+    {
+     "step": 3,
+     "feature": "dist_sq",
+     "rmse": 6.7288,
+     "gain_vs_current": -0.0021
+    },
+    {
+     "step": 3,
+     "feature": "log_dist",
+     "rmse": 6.728,
+     "gain_vs_current": -0.0013
+    },
+    {
+     "step": 3,
+     "feature": "items_x_food",
+     "rmse": 6.7274,
+     "gain_vs_current": -0.0007
+    },
+    {
+     "step": 3,
+     "feature": "peak_flag",
+     "rmse": 6.7267,
+     "gain_vs_current": -0.0
+    },
+    {
+     "step": 3,
+     "feature": "bad_weather_flag",
+     "rmse": 6.7267,
+     "gain_vs_current": -0.0
+    },
+    {
+     "step": 3,
+     "feature": "area_x_tod",
+     "rmse": 6.7414,
+     "gain_vs_current": -0.0148
+    }
+   ]
+  },
+  "tree_family": {
+   "chosen": [],
+   "final_rmse": 6.7806,
+   "trace": [
+    {
+     "step": 1,
+     "feature": "dist_x_traffic",
+     "rmse": 6.7737,
+     "gain_vs_current": 0.0069
+    },
+    {
+     "step": 1,
+     "feature": "dist_x_vehicle",
+     "rmse": 6.797,
+     "gain_vs_current": -0.0164
+    },
+    {
+     "step": 1,
+     "feature": "dist_sq",
+     "rmse": 6.7806,
+     "gain_vs_current": 0.0
+    },
+    {
+     "step": 1,
+     "feature": "log_dist",
+     "rmse": 6.7806,
+     "gain_vs_current": 0.0
+    },
+    {
+     "step": 1,
+     "feature": "items_x_food",
+     "rmse": 6.7905,
+     "gain_vs_current": -0.0098
+    },
+    {
+     "step": 1,
+     "feature": "peak_flag",
+     "rmse": 6.7834,
+     "gain_vs_current": -0.0028
+    },
+    {
+     "step": 1,
+     "feature": "bad_weather_flag",
+     "rmse": 6.7872,
+     "gain_vs_current": -0.0066
+    },
+    {
+     "step": 1,
+     "feature": "area_x_tod",
+     "rmse": 6.7935,
+     "gain_vs_current": -0.0129
+    }
+   ]
+  }
+ },
+ "feature_config": {
+  "linear_family": {
+   "impute": "mode_by_tod",
+   "flags": true,
+   "extras": [
+    "dist_x_traffic",
+    "dist_x_vehicle"
+   ]
+  },
+  "tree_family": {
+   "impute": "unknown",
+   "flags": true,
+   "extras": []
+  }
+ },
+ "model_comparison": {
+  "linear": {
+   "rmse": 6.726670540115161,
+   "rmse_std": 0.1585024960408965,
+   "mae": 4.7245796908049,
+   "r2": 0.6726654866616426
+  },
+  "ridge": {
+   "rmse": 6.72665718067981,
+   "rmse_std": 0.15850128592242713,
+   "mae": 4.724575067088774,
+   "r2": 0.6726668152543188
+  },
+  "rf": {
+   "rmse": 7.263144576454727,
+   "rmse_std": 0.18960437551738488,
+   "mae": 5.215858837612927,
+   "r2": 0.6184365147569483
+  },
+  "et": {
+   "rmse": 7.577388445388369,
+   "rmse_std": 0.2139326260502434,
+   "mae": 5.434211424079509,
+   "r2": 0.5848030209181496
+  },
+  "hgb": {
+   "rmse": 6.843536420349695,
+   "rmse_std": 0.1941163157241949,
+   "mae": 4.844353372615995,
+   "r2": 0.6612784928194202
+  },
+  "xgb": {
+   "rmse": 6.866622403656689,
+   "rmse_std": 0.1687568928784138,
+   "mae": 4.85805577099214,
+   "r2": 0.6590021686445392
+  },
+  "lgbm": {
+   "rmse": 6.7806257182900715,
+   "rmse_std": 0.18039594713455806,
+   "mae": 4.792964657182193,
+   "r2": 0.6674476095856223
+  },
+  "cat": {
+   "rmse": 6.668268321962751,
+   "rmse_std": 0.16887070275357055,
+   "mae": 4.690619299571576,
+   "r2": 0.6783389668032566
+  }
+ },
+ "top3": [
+  "cat",
+  "ridge",
+  "lgbm"
+ ],
+ "tuned_params": {
+  "cat": {
+   "learning_rate": 0.019304653676042467,
+   "depth": 4,
+   "l2_leaf_reg": 3.13209205983067,
+   "random_strength": 0.4057373474596862,
+   "bagging_temperature": 0.13125735633758084
+  },
+  "ridge": {
+   "alpha": 53.576156757785455
+  },
+  "lgbm": {
+   "learning_rate": 0.00947068761866784,
+   "num_leaves": 5,
+   "min_child_samples": 8,
+   "subsample": 0.6624870429790751,
+   "colsample_bytree": 0.9221946022282961,
+   "reg_alpha": 0.0006064029588473865,
+   "reg_lambda": 0.9424307270278199,
+   "subsample_freq": 1
+  }
+ },
+ "tuned_cv": {
+  "cat": {
+   "rmse": 6.643247028874108,
+   "rmse_std": 0.16769763201297866,
+   "mae": 4.6781583996059215,
+   "r2": 0.6806817342231256
+  },
+  "ridge": {
+   "rmse": 6.726350698278294,
+   "rmse_std": 0.15844265422215842,
+   "mae": 4.724672293836962,
+   "r2": 0.6726985638508552
+  },
+  "lgbm": {
+   "rmse": 6.648888868504698,
+   "rmse_std": 0.1670180104331111,
+   "mae": 4.680218340524998,
+   "r2": 0.6802074414568093
+  }
+ },
+ "log_target_cv": {
+  "cat": {
+   "rmse": 6.661679210233955,
+   "rmse_std": 0.1622919958500744,
+   "mae": 4.628351640798806,
+   "r2": 0.6789360338338848
+  },
+  "ridge": {
+   "rmse": 6.8861732411257215,
+   "rmse_std": 0.18422628464336857,
+   "mae": 4.770620318093367,
+   "r2": 0.6569064108392936
+  },
+  "lgbm": {
+   "rmse": 6.676296922854465,
+   "rmse_std": 0.1700722409614883,
+   "mae": 4.629923072793845,
+   "r2": 0.6776113106326082
+  }
+ },
+ "ensembles": {
+  "members": [
+   "cat",
+   "ridge",
+   "lgbm"
+  ],
+  "blend_weights": [
+   0.4768,
+   0.2542,
+   0.269
+  ],
+  "blend_cv_rmse": 6.626860205971925,
+  "blend_cv_rmse_std": 0.16463510958110303,
+  "blend_gain": 0.016386822902182806,
+  "blend_gain_se": 0.004872868516542174,
+  "stack_cv": {
+   "rmse": 6.624554868833928,
+   "rmse_std": 0.16286432247821758,
+   "mae": 4.649836480237155,
+   "r2": 0.6824804830598394
+  },
+  "stack_gain": 0.01869216004018058,
+  "stack_gain_se": 0.006081218744609457
+ },
+ "final": {
+  "train": {
+   "rmse": 6.1949867863210075,
+   "mae": 4.371438215236762,
+   "r2": 0.7232767505079858
+  },
+  "cv": {
+   "rmse": 6.624554868833928,
+   "rmse_std": 0.16286432247821758,
+   "mae": 4.649836480237155,
+   "r2": 0.6824804830598394
+  },
+  "test": {
+   "rmse": 6.658406289398655,
+   "mae": 4.768865451156786,
+   "r2": 0.6683094660507795
+  },
+  "improvement_vs_mean_pct": 43.739769141772655,
+  "improvement_vs_linear_pct": 3.403406973287304,
+  "train_cv_ratio": 0.9351551778167195,
+  "overfitting_flag": false,
+  "final_model": "stack of [('cat', False), ('ridge', False), ('lgbm', False)]"
+ },
+ "leakage_checks": {
+  "test_rows_identical_to_a_train_row_incl_target": 3,
+  "spearman_orderid_vs_target_train": 0.0066200097589401785,
+  "order_id_used_as_feature": false
+ },
+ "test_error_by_group": {
+  "area": [
+   {
+    "area": "Al Barsha",
+    "n": 234,
+    "rmse": 7.34,
+    "mae": 4.71,
+    "bias": -0.46,
+    "mean_actual": 38.1
+   },
+   {
+    "area": "Business Bay",
+    "n": 286,
+    "rmse": 5.81,
+    "mae": 4.35,
+    "bias": -0.38,
+    "mean_actual": 39.33
+   },
+   {
+    "area": "Deira",
+    "n": 237,
+    "rmse": 7.34,
+    "mae": 5.04,
+    "bias": 0.51,
+    "mean_actual": 37.54
+   },
+   {
+    "area": "Downtown Dubai",
+    "n": 274,
+    "rmse": 6.89,
+    "mae": 4.95,
+    "bias": 0.56,
+    "mean_actual": 39.61
+   },
+   {
+    "area": "Dubai Marina",
+    "n": 323,
+    "rmse": 6.55,
+    "mae": 4.81,
+    "bias": -0.03,
+    "mean_actual": 38.42
+   },
+   {
+    "area": "Dubai Silicon Oasis",
+    "n": 147,
+    "rmse": 7.18,
+    "mae": 5.21,
+    "bias": 0.52,
+    "mean_actual": 40.53
+   },
+   {
+    "area": "Jumeirah",
+    "n": 159,
+    "rmse": 5.73,
+    "mae": 4.26,
+    "bias": -0.32,
+    "mean_actual": 38.2
+   },
+   {
+    "area": "Jumeirah Village Circle",
+    "n": 302,
+    "rmse": 6.4,
+    "mae": 4.84,
+    "bias": 0.35,
+    "mean_actual": 40.0
+   }
+  ],
+  "traffic_level": [
+   {
+    "traffic_level": "High",
+    "n": 689,
+    "rmse": 6.85,
+    "mae": 4.85,
+    "bias": 0.06,
+    "mean_actual": 41.15
+   },
+   {
+    "traffic_level": "Low",
+    "n": 508,
+    "rmse": 6.78,
+    "mae": 4.7,
+    "bias": -0.08,
+    "mean_actual": 36.46
+   },
+   {
+    "traffic_level": "Medium",
+    "n": 698,
+    "rmse": 6.34,
+    "mae": 4.71,
+    "bias": 0.36,
+    "mean_actual": 38.58
+   },
+   {
+    "traffic_level": "Missing",
+    "n": 67,
+    "rmse": 6.99,
+    "mae": 5.12,
+    "bias": -1.14,
+    "mean_actual": 39.31
+   }
+  ],
+  "vehicle_type": [
+   {
+    "vehicle_type": "Bicycle",
+    "n": 143,
+    "rmse": 6.6,
+    "mae": 4.7,
+    "bias": -0.13,
+    "mean_actual": 37.57
+   },
+   {
+    "vehicle_type": "Car",
+    "n": 333,
+    "rmse": 7.93,
+    "mae": 5.43,
+    "bias": -0.11,
+    "mean_actual": 46.6
+   },
+   {
+    "vehicle_type": "Motorbike",
+    "n": 1486,
+    "rmse": 6.34,
+    "mae": 4.63,
+    "bias": 0.16,
+    "mean_actual": 37.38
+   }
+  ],
+  "time_of_day": [
+   {
+    "time_of_day": "Afternoon",
+    "n": 208,
+    "rmse": 5.44,
+    "mae": 3.95,
+    "bias": 0.33,
+    "mean_actual": 36.25
+   },
+   {
+    "time_of_day": "Evening",
+    "n": 776,
+    "rmse": 6.79,
+    "mae": 4.97,
+    "bias": 0.13,
+    "mean_actual": 40.62
+   },
+   {
+    "time_of_day": "Late night",
+    "n": 298,
+    "rmse": 5.96,
+    "mae": 4.29,
+    "bias": 0.24,
+    "mean_actual": 35.18
+   },
+   {
+    "time_of_day": "Lunch",
+    "n": 531,
+    "rmse": 6.91,
+    "mae": 4.97,
+    "bias": 0.0,
+    "mean_actual": 39.97
+   },
+   {
+    "time_of_day": "Morning",
+    "n": 149,
+    "rmse": 7.84,
+    "mae": 5.1,
+    "bias": -0.46,
+    "mean_actual": 38.01
+   }
+  ]
+ },
+ "test_worst10": [
+  {
+   "area": "Deira",
+   "food_type": "Desserts",
+   "time_of_day": "Lunch",
+   "traffic_level": "Medium",
+   "weather": "Extreme heat",
+   "vehicle_type": "Car",
+   "distance_km": "2.8",
+   "items_in_order": NaN,
+   "order_id": "F120845",
+   "actual": "71.0",
+   "predicted": "32.1",
+   "error": "-38.9",
+   "abs_error": "38.9"
+  },
+  {
+   "area": "Business Bay",
+   "food_type": "Grills",
+   "time_of_day": "Lunch",
+   "traffic_level": "High",
+   "weather": "Clear",
+   "vehicle_type": "Motorbike",
+   "distance_km": "1.6",
+   "items_in_order": "3.0",
+   "order_id": "F120764",
+   "actual": "77.0",
+   "predicted": "39.6",
+   "error": "-37.4",
+   "abs_error": "37.4"
+  },
+  {
+   "area": "Al Barsha",
+   "food_type": "Grills",
+   "time_of_day": "Evening",
+   "traffic_level": "High",
+   "weather": "Clear",
+   "vehicle_type": "Car",
+   "distance_km": NaN,
+   "items_in_order": "4.0",
+   "order_id": "F122385",
+   "actual": "92.0",
+   "predicted": "55.1",
+   "error": "-36.9",
+   "abs_error": "36.9"
+  },
+  {
+   "area": "Dubai Silicon Oasis",
+   "food_type": "Pizza",
+   "time_of_day": "Morning",
+   "traffic_level": "Low",
+   "weather": "Clear",
+   "vehicle_type": "Motorbike",
+   "distance_km": "4.5",
+   "items_in_order": "2.0",
+   "order_id": "F121633",
+   "actual": "69.0",
+   "predicted": "32.5",
+   "error": "-36.5",
+   "abs_error": "36.5"
+  },
+  {
+   "area": "Al Barsha",
+   "food_type": "Desserts",
+   "time_of_day": "Evening",
+   "traffic_level": "Low",
+   "weather": "Clear",
+   "vehicle_type": "Motorbike",
+   "distance_km": "4.4",
+   "items_in_order": "4.0",
+   "order_id": "F129798",
+   "actual": "65.0",
+   "predicted": "30.1",
+   "error": "-34.9",
+   "abs_error": "34.9"
+  },
+  {
+   "area": "Downtown Dubai",
+   "food_type": "Grills",
+   "time_of_day": "Morning",
+   "traffic_level": "High",
+   "weather": "Clear",
+   "vehicle_type": "Car",
+   "distance_km": "5.5",
+   "items_in_order": "4.0",
+   "order_id": "F125789",
+   "actual": "92.0",
+   "predicted": "57.2",
+   "error": "-34.8",
+   "abs_error": "34.8"
+  },
+  {
+   "area": "Al Barsha",
+   "food_type": "Pizza",
+   "time_of_day": "Evening",
+   "traffic_level": "High",
+   "weather": "Clear",
+   "vehicle_type": "Car",
+   "distance_km": "7.5",
+   "items_in_order": "3.0",
+   "order_id": "F124670",
+   "actual": "94.0",
+   "predicted": "61.1",
+   "error": "-32.9",
+   "abs_error": "32.9"
+  },
+  {
+   "area": "Deira",
+   "food_type": "Fried chicken",
+   "time_of_day": "Afternoon",
+   "traffic_level": "High",
+   "weather": "Extreme heat",
+   "vehicle_type": "Car",
+   "distance_km": "6.7",
+   "items_in_order": "2.0",
+   "order_id": "F123210",
+   "actual": "83.0",
+   "predicted": "50.4",
+   "error": "-32.6",
+   "abs_error": "32.6"
+  },
+  {
+   "area": "Downtown Dubai",
+   "food_type": "Burgers",
+   "time_of_day": "Evening",
+   "traffic_level": "Medium",
+   "weather": "Clear",
+   "vehicle_type": "Motorbike",
+   "distance_km": "2.4",
+   "items_in_order": "3.0",
+   "order_id": "F126857",
+   "actual": "64.0",
+   "predicted": "31.4",
+   "error": "-32.6",
+   "abs_error": "32.6"
+  },
+  {
+   "area": "Deira",
+   "food_type": "Pizza",
+   "time_of_day": "Late night",
+   "traffic_level": "Low",
+   "weather": "Clear",
+   "vehicle_type": "Motorbike",
+   "distance_km": "4.8",
+   "items_in_order": "2.0",
+   "order_id": "F121953",
+   "actual": "67.0",
+   "predicted": "34.6",
+   "error": "-32.4",
+   "abs_error": "32.4"
+  }
+ ],
+ "noise": {
+  "learning_curve": [
+   {
+    "train_rows": 1255,
+    "cv_rmse": 6.9776
+   },
+   {
+    "train_rows": 2511,
+    "cv_rmse": 6.8407
+   },
+   {
+    "train_rows": 3766,
+    "cv_rmse": 6.7676
+   },
+   {
+    "train_rows": 5022,
+    "cv_rmse": 6.6874
+   },
+   {
+    "train_rows": 6278,
+    "cv_rmse": 6.6662
+   }
+  ],
+  "near_identical_groups": 265,
+  "near_identical_rows": 562,
+  "near_identical_pooled_sd": 6.206012435366503
+ },
+ "shap_mean_abs": {
+  "distance_km": 5.371,
+  "food_type": 4.2059,
+  "vehicle_type": 2.1552,
+  "items_in_order": 1.7859,
+  "traffic_ord": 1.7285,
+  "time_of_day": 1.4089,
+  "area": 1.2254,
+  "weather": 0.8051,
+  "distance_km_missing": 0.053,
+  "items_in_order_missing": 0.0434,
+  "traffic_level_missing": 0.0378,
+  "weather_missing": 0.0211
+ },
+ "shap_space": "minutes",
+ "runtime_min": 21.02777789036433
+}
