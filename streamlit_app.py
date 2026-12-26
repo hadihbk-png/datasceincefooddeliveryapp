@@ -17,7 +17,12 @@ def get_model():
     return load_model()
 
 
-model = get_model()
+try:
+    model = get_model()
+except Exception as e:  # show the real cause on the page instead of a blank failure
+    st.error("The model could not be loaded. Details below. Please share them with the maintainer.")
+    st.exception(e)
+    st.stop()
 typical_err = round(model["cv_rmse"], 1)
 
 st.title("How long will this delivery take?")

@@ -1,12 +1,12 @@
-catboost==1.2.10
-joblib==1.6.0
-lightgbm==4.7.0
-matplotlib==3.11.2
+# Runtime dependencies: enough to load model.joblib, run predict.py and the Streamlit app.
+# Versions must match the ones model.joblib was saved with. Python >= 3.11.
+# To retrain (train.py), install requirements-train.txt instead.
 numpy==2.4.6
-optuna==5.1.0
 pandas==3.1.2
 scikit-learn==1.9.1
 scipy==1.17.1
-shap==0.51.0
+catboost==1.2.10
+lightgbm==4.7.0
 xgboost==3.2.0
+joblib==1.6.0
 streamlit==1.69.0
