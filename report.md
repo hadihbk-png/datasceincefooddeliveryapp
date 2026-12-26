@@ -132,8 +132,8 @@ SHAP importance comes from the CatBoost component, in minutes of average impact 
 | `delivery_pipeline.py` | Cleaning and feature transformers used inside the saved model |
 | `predict.py` | `python predict.py --area "Dubai Marina" --food_type Pizza --time_of_day Evening --distance_km 4.2 --items_in_order 3 --traffic_level High --weather Clear --vehicle_type Motorbike` |
 | `model.joblib` | The complete fitted pipeline, including cleaning |
-| `streamlit_app.py` | Web app (Streamlit Community Cloud) |
-| `app.py`, `render.yaml`, `requirements-api.txt` | Optional REST API (e.g. on Render) |
+| `app.py` | Web app (Streamlit Community Cloud main file) |
+| `api.py`, `render.yaml`, `requirements-api.txt` | Optional REST API (e.g. on Render) |
 | `web/`, `netlify.toml` | Optional static form for Netlify that calls the API |
 | `requirements.txt` | Pinned runtime libraries for the model and Streamlit app (Python ≥ 3.11) |
 | `requirements-train.txt` | Adds Optuna, SHAP and matplotlib, needed to rerun `train.py` |
