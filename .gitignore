@@ -1,0 +1,9 @@
+.env
+.env.*
+.venv/
+__pycache__/
+*.pyc
+outputs/
+catboost_info/
+*.csv
+inspect_data.py
