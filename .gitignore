@@ -7,3 +7,4 @@ outputs/*.txt
 catboost_info/
 *.csv
 inspect_data.py
+!outputs/*.csv

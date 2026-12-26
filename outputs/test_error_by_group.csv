@@ -1,0 +1,21 @@
+group,level,n,rmse,mae,bias,mean_actual
+area,Al Barsha,234,7.34,4.71,-0.46,38.1
+area,Business Bay,286,5.81,4.35,-0.38,39.33
+area,Deira,237,7.34,5.04,0.51,37.54
+area,Downtown Dubai,274,6.89,4.95,0.56,39.61
+area,Dubai Marina,323,6.55,4.81,-0.03,38.42
+area,Dubai Silicon Oasis,147,7.18,5.21,0.52,40.53
+area,Jumeirah,159,5.73,4.26,-0.32,38.2
+area,Jumeirah Village Circle,302,6.4,4.84,0.35,40.0
+traffic_level,High,689,6.85,4.85,0.06,41.15
+traffic_level,Low,508,6.78,4.7,-0.08,36.46
+traffic_level,Medium,698,6.34,4.71,0.36,38.58
+traffic_level,Missing,67,6.99,5.12,-1.14,39.31
+vehicle_type,Bicycle,143,6.6,4.7,-0.13,37.57
+vehicle_type,Car,333,7.93,5.43,-0.11,46.6
+vehicle_type,Motorbike,1486,6.34,4.63,0.16,37.38
+time_of_day,Afternoon,208,5.44,3.95,0.33,36.25
+time_of_day,Evening,776,6.79,4.97,0.13,40.62
+time_of_day,Late night,298,5.96,4.29,0.24,35.18
+time_of_day,Lunch,531,6.91,4.97,0.0,39.97
+time_of_day,Morning,149,7.84,5.1,-0.46,38.01
